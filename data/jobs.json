@@ -36,6 +36,18 @@
     "days_left": 12
   },
   {
+    "name": "松果智能研究院",
+    "comp_type": "外企",
+    "industry": "人工智能",
+    "recruit": "日常实习",
+    "cohort": "2026届本科及以上",
+    "cities": "星港园区",
+    "positions": "前端页面质量分析实习生",
+    "update_date": "2026-07-12",
+    "deadline": "长期有效",
+    "days_left": null
+  },
+  {
     "name": "宁波协同文创有限公司",
     "comp_type": "民企",
     "industry": "电商跨境",
@@ -81,18 +93,6 @@
     "positions": "城市开发,能城融合,城市服务,科技与信息化,人力资源管理房地产开发与管理、城乡规划、新能源科学与工程、能源动力、能源与环境系统工程、电气工程、建筑环境与能源应用工程、建筑电气与智能化、自动化、计算机科......",
     "update_date": "2026-12-03",
     "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "星河未来科技",
-    "comp_type": "民企",
-    "industry": "智能制造",
-    "recruit": "校招",
-    "cohort": "2026届本科及以上",
-    "cities": "深空基地",
-    "positions": "反爬数据分析岗",
-    "update_date": "2026-07-12",
-    "deadline": "长期有效",
     "days_left": null
   },
   {
@@ -252,6 +252,18 @@
     "days_left": 7
   },
   {
+    "name": "澜舟数字科技",
+    "comp_type": "民企",
+    "industry": "互联网",
+    "recruit": "秋招提前批",
+    "cohort": "2026届本科及以上",
+    "cities": "海川新区",
+    "positions": "数据采集治理工程师",
+    "update_date": "2026-07-12",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
     "name": "茶颜家族",
     "comp_type": "民企",
     "industry": "餐饮",
@@ -261,18 +273,6 @@
     "positions": "门店实习生",
     "update_date": "2026-12-03",
     "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "启明星辰实验室",
-    "comp_type": "央国企",
-    "industry": "信息安全",
-    "recruit": "校招",
-    "cohort": "2026届硕士及以上",
-    "cities": "云岭基地",
-    "positions": "内容安全策略分析师",
-    "update_date": "2026-07-12",
-    "deadline": "长期有效",
     "days_left": null
   },
   {
@@ -417,18 +417,6 @@
     "positions": "客户代表,管培生,饲料产品经理助理,养殖技术服务,行政助理,产品检化验,实习生专业不限、动医、动科、食品、动科学、畜牧兽医、食品检测、生物",
     "update_date": "2026-12-03",
     "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "松果智能研究院",
-    "comp_type": "外企",
-    "industry": "人工智能",
-    "recruit": "日常实习",
-    "cohort": "2026届本科及以上",
-    "cities": "星港园区",
-    "positions": "前端页面质量分析实习生",
-    "update_date": "2026-07-12",
-    "deadline": "长期有效",
     "days_left": null
   },
   {
