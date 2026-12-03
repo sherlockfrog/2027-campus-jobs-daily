@@ -84,6 +84,18 @@
     "days_left": null
   },
   {
+    "name": "星河未来科技",
+    "comp_type": "民企",
+    "industry": "智能制造",
+    "recruit": "校招",
+    "cohort": "2026届本科及以上",
+    "cities": "深空基地",
+    "positions": "反爬数据分析岗",
+    "update_date": "2026-07-12",
+    "deadline": "长期有效",
+    "days_left": null
+  },
+  {
     "name": "中国证券投资基金业协会",
     "comp_type": "事业单位",
     "industry": "银行/金融",
@@ -154,18 +166,6 @@
     "update_date": "2026-12-03",
     "deadline": "2026-12-15",
     "days_left": 12
-  },
-  {
-    "name": "澜舟数字科技",
-    "comp_type": "民企",
-    "industry": "互联网",
-    "recruit": "秋招提前批",
-    "cohort": "2026届本科及以上",
-    "cities": "海川新区",
-    "positions": "数据采集治理工程师",
-    "update_date": "2026-07-12",
-    "deadline": "招满为止",
-    "days_left": null
   },
   {
     "name": "首都师范大学大兴附属中学",
@@ -264,6 +264,18 @@
     "days_left": null
   },
   {
+    "name": "启明星辰实验室",
+    "comp_type": "央国企",
+    "industry": "信息安全",
+    "recruit": "校招",
+    "cohort": "2026届硕士及以上",
+    "cities": "云岭基地",
+    "positions": "内容安全策略分析师",
+    "update_date": "2026-07-12",
+    "deadline": "长期有效",
+    "days_left": null
+  },
+  {
     "name": "湖北茶颜悦色",
     "comp_type": "民企",
     "industry": "酒水",
@@ -348,18 +360,6 @@
     "days_left": null
   },
   {
-    "name": "松果智能研究院",
-    "comp_type": "外企",
-    "industry": "人工智能",
-    "recruit": "日常实习",
-    "cohort": "2026届本科及以上",
-    "cities": "星港园区",
-    "positions": "前端页面质量分析实习生",
-    "update_date": "2026-07-12",
-    "deadline": "长期有效",
-    "days_left": null
-  },
-  {
     "name": "南方财经全媒体集团",
     "comp_type": "央国企",
     "industry": "传媒出版",
@@ -408,18 +408,6 @@
     "days_left": null
   },
   {
-    "name": "星河未来科技",
-    "comp_type": "民企",
-    "industry": "智能制造",
-    "recruit": "校招",
-    "cohort": "2026届本科及以上",
-    "cities": "深空基地",
-    "positions": "反爬数据分析岗",
-    "update_date": "2026-07-12",
-    "deadline": "长期有效",
-    "days_left": null
-  },
-  {
     "name": "福建创和美生物",
     "comp_type": "民企",
     "industry": "农林牧渔",
@@ -429,6 +417,18 @@
     "positions": "客户代表,管培生,饲料产品经理助理,养殖技术服务,行政助理,产品检化验,实习生专业不限、动医、动科、食品、动科学、畜牧兽医、食品检测、生物",
     "update_date": "2026-12-03",
     "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "松果智能研究院",
+    "comp_type": "外企",
+    "industry": "人工智能",
+    "recruit": "日常实习",
+    "cohort": "2026届本科及以上",
+    "cities": "星港园区",
+    "positions": "前端页面质量分析实习生",
+    "update_date": "2026-07-12",
+    "deadline": "长期有效",
     "days_left": null
   },
   {
@@ -657,18 +657,6 @@
     "positions": "机械类、电气类、电子信息类、材料类、工业工程类等",
     "update_date": "2026-12-03",
     "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "启明星辰实验室",
-    "comp_type": "央国企",
-    "industry": "信息安全",
-    "recruit": "校招",
-    "cohort": "2026届硕士及以上",
-    "cities": "云岭基地",
-    "positions": "内容安全策略分析师",
-    "update_date": "2026-07-12",
-    "deadline": "长期有效",
     "days_left": null
   },
   {
