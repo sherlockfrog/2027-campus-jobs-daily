@@ -1,0 +1,38 @@
+name: Daily Campus Jobs Auto Update
+
+on:
+  schedule:
+    # 北京时间 08:30 和 18:30 自动更新 (UTC 00:30, 10:30)
+    - cron: '30 0 * * *'
+    - cron: '30 10 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-campus-jobs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Scrape and render README
+        env:
+          # 在 GitHub 仓库 Settings -> Secrets and variables -> Actions -> Variables 中新增 AFFILIATE_URL
+          AFFILIATE_URL: ${{ vars.AFFILIATE_URL || secrets.AFFILIATE_URL || 'https://www.givemeoc.com/?ref=YOUR_CODE' }}
+        run: python scripts/update_readme.py
+
+      - name: Commit and push updated README and data
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: 自动更新今日校招/实习汇总表"
+          file_pattern: "README.md data/jobs.json"
