@@ -12,6 +12,18 @@
     "days_left": null
   },
   {
+    "name": "澜舟数字科技",
+    "comp_type": "民企",
+    "industry": "互联网",
+    "recruit": "秋招提前批",
+    "cohort": "2026届本科及以上",
+    "cities": "海川新区",
+    "positions": "数据采集治理工程师",
+    "update_date": "2026-07-12",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
     "name": "异格技术",
     "comp_type": "民企",
     "industry": "科技",
@@ -188,18 +200,6 @@
     "cities": "杭州,长沙",
     "positions": "AI运营实习生新媒体类",
     "update_date": "2026-12-05",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "澜舟数字科技",
-    "comp_type": "民企",
-    "industry": "互联网",
-    "recruit": "秋招提前批",
-    "cohort": "2026届本科及以上",
-    "cities": "海川新区",
-    "positions": "数据采集治理工程师",
-    "update_date": "2026-07-12",
     "deadline": "招满为止",
     "days_left": null
   },
@@ -516,18 +516,6 @@
     "days_left": null
   },
   {
-    "name": "松果智能研究院",
-    "comp_type": "外企",
-    "industry": "人工智能",
-    "recruit": "日常实习",
-    "cohort": "2026届本科及以上",
-    "cities": "星港园区",
-    "positions": "前端页面质量分析实习生",
-    "update_date": "2026-07-12",
-    "deadline": "长期有效",
-    "days_left": null
-  },
-  {
     "name": "阳航空产业集团有限公司所属子企业",
     "comp_type": "央国企",
     "industry": "国企",
@@ -705,6 +693,18 @@
     "positions": "高级数字化工程师、高级机械工程师、高级NPI工程师、治具工程师、高级项目工程师、高级工艺工程师、工艺开发工程师、工艺工程师",
     "update_date": "2026-12-04",
     "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "松果智能研究院",
+    "comp_type": "外企",
+    "industry": "人工智能",
+    "recruit": "日常实习",
+    "cohort": "2026届本科及以上",
+    "cities": "星港园区",
+    "positions": "前端页面质量分析实习生",
+    "update_date": "2026-07-12",
+    "deadline": "长期有效",
     "days_left": null
   },
   {
