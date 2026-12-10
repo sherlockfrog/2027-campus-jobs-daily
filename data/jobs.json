@@ -1,5 +1,485 @@
 [
   {
+    "name": "福建省武夷山市事业单位",
+    "comp_type": "事业单位",
+    "industry": "事业单位",
+    "recruit": "秋招",
+    "cohort": "2027届",
+    "cities": "武夷山",
+    "positions": "高中语文教师（1 人），高中数学教师（1 人），高中英语教师（3 人），高中思想政治教师（1 人），高中美术教师（1 人），学科教师（计算机方向，1 人），专业技术（审计方向，1 人）中国语言文学，学......",
+    "update_date": "2026-12-10",
+    "deadline": "2026-12-15",
+    "days_left": 5
+  },
+  {
+    "name": "百济神州",
+    "comp_type": "民企",
+    "industry": "生物医药",
+    "recruit": "秋招",
+    "cohort": "2027届",
+    "cities": "北京,上海,苏州,武汉,广州",
+    "positions": "研究员,制剂研究员",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "无涯投资",
+    "comp_type": "民企",
+    "industry": "银行/金融",
+    "recruit": "秋招",
+    "cohort": "2027届,2028届",
+    "cities": "上海",
+    "positions": "交易系统工程师,基础架构工程师（数据/中间件方向）,量化策略研究员计算机、数学、统计、物理",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "IQVIA艾昆纬",
+    "comp_type": "外企/合资",
+    "industry": "外企,生物医药",
+    "recruit": "实习",
+    "cohort": "2027届",
+    "cities": "北京,上海",
+    "positions": "临床监查员校招实习生,CRA实习生,CRA,临床监查员实习生，医药、生物、临床、生命科学",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "东土科技",
+    "comp_type": "企业",
+    "industry": "科技,其他",
+    "recruit": "秋招",
+    "cohort": "2025届,2026届,2027届",
+    "cities": "北京,上海,南京,武汉,宜昌,广州,深圳,成都",
+    "positions": "物理AI,具身智能,算法,软件,硬件,职能",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "柳药集团",
+    "comp_type": "民企",
+    "industry": "生物医药",
+    "recruit": "秋招补录",
+    "cohort": "2027届",
+    "cities": "南宁,柳州,桂林,北海,钦州,贵港,玉林,百色,贺州,河池,来宾,崇左",
+    "positions": "管培生",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "澜舟数字科技",
+    "comp_type": "民企",
+    "industry": "互联网",
+    "recruit": "秋招提前批",
+    "cohort": "2026届本科及以上",
+    "cities": "海川新区",
+    "positions": "数据采集治理工程师",
+    "update_date": "2026-07-12",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "瓦特曼智能",
+    "comp_type": "民企",
+    "industry": "科技",
+    "recruit": "秋招",
+    "cohort": "2027届",
+    "cities": "北京,长沙",
+    "positions": "AI原生管培生，专业不限",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "东风汽车",
+    "comp_type": "央国企",
+    "industry": "国企,新能源",
+    "recruit": "秋招",
+    "cohort": "2027届",
+    "cities": "北京,天津,石家庄,保定,太原,晋中,沈阳,大连,抚顺,铁岭,哈尔滨,上海,南京,无锡,苏州,扬州,......",
+    "positions": "法务业务管培生,VLM/VLA大模型,智慧底盘系统架构,动力电池系统开发,车载数字人大模型,整车开发,世界模型,数据科学,零售储备营销管培生（全国）,整车开发工程师,新能源研发工程师,智能网联工程师,......",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "中国光大集团",
+    "comp_type": "央国企",
+    "industry": "金融",
+    "recruit": "秋招",
+    "cohort": "2024,2025,2026,2027届",
+    "cities": "北京",
+    "positions": "博士后",
+    "update_date": "2026-12-10",
+    "deadline": "2027-01-31",
+    "days_left": 52
+  },
+  {
+    "name": "斯丹姆",
+    "comp_type": "民企",
+    "industry": "生物/医药",
+    "recruit": "秋招",
+    "cohort": "2027届",
+    "cities": "沈阳,苏州",
+    "positions": "生物统计师",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "X-MOTORS",
+    "comp_type": "民企",
+    "industry": "汽车产业",
+    "recruit": "秋招",
+    "cohort": "2027届",
+    "cities": "新加坡,海外",
+    "positions": "市场营销管培生、海外商务管培生、门店运营管培生、EV 运营管培生、供应链管培生、海外人力管培生",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "宁波金融资产管理股份有限公司",
+    "comp_type": "央国企",
+    "industry": "金融",
+    "recruit": "秋招",
+    "cohort": "2027届",
+    "cities": "宁波,浙江",
+    "positions": "投资助理岗",
+    "update_date": "2026-12-10",
+    "deadline": "2026-12-27",
+    "days_left": 17
+  },
+  {
+    "name": "科大讯飞",
+    "comp_type": "民企",
+    "industry": "数码产品",
+    "recruit": "秋招",
+    "cohort": "2025,2026,2027届",
+    "cities": "北京,合肥,上海,广州,西安",
+    "positions": "顶尖AI技术人才",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "松果智能研究院",
+    "comp_type": "外企",
+    "industry": "人工智能",
+    "recruit": "日常实习",
+    "cohort": "2026届本科及以上",
+    "cities": "星港园区",
+    "positions": "前端页面质量分析实习生",
+    "update_date": "2026-07-12",
+    "deadline": "长期有效",
+    "days_left": null
+  },
+  {
+    "name": "象山农商银行",
+    "comp_type": "银行",
+    "industry": "金融",
+    "recruit": "实习",
+    "cohort": "2027,2028届",
+    "cities": "浙江宁波",
+    "positions": "实习生",
+    "update_date": "2026-12-10",
+    "deadline": "2026-12-25",
+    "days_left": 15
+  },
+  {
+    "name": "北京台听听FM",
+    "comp_type": "事业单位",
+    "industry": "影视文化",
+    "recruit": "实习",
+    "cohort": "2027,2028届",
+    "cities": "北京",
+    "positions": "实习主播（招10人）",
+    "update_date": "2026-12-10",
+    "deadline": "2026-12-31",
+    "days_left": 21
+  },
+  {
+    "name": "汉中锌业有限责任公司",
+    "comp_type": "央国企",
+    "industry": "国企",
+    "recruit": "秋招",
+    "cohort": "2027届,2026届",
+    "cities": "汉中",
+    "positions": "冶金工程（有色金属冶金），粉体材料科学与工程，化学工程与工艺，应用化学，安全工程（工业方向），环境工程，机械工程，机械设计制造及其自动化，过程装备与控制工程，自动化，审计学，商务经济学，汉语言文学，档......",
+    "update_date": "2026-12-10",
+    "deadline": "2027-06-10",
+    "days_left": 182
+  },
+  {
+    "name": "宁德市城建集团有限公司",
+    "comp_type": "央国企",
+    "industry": "国企",
+    "recruit": "秋招",
+    "cohort": "2026届,2025届",
+    "cities": "宁德",
+    "positions": "投资发展部职员，工程项目部职员，成本控制部职员，投资经营部职员，计划财务部职员，综合办公室主办，财务部职员，财务处干事，综合管理部职员（会计），工程项目部主办（苗圃园艺）经济贸易类，财政金融类，会计与......",
+    "update_date": "2026-12-10",
+    "deadline": "2026-12-21",
+    "days_left": 11
+  },
+  {
+    "name": "四川省宜宾丽彩集团有限公司",
+    "comp_type": "央国企",
+    "industry": "国企",
+    "recruit": "秋招",
+    "cohort": "2027届,2026届,2025届",
+    "cities": "宜宾",
+    "positions": "经济运行管理，结构设计员，工程技术员，印前工艺员，印前制作员，生产操作工，会计核算岗，信息化运维岗，审计岗，法务与合规岗，零星物资采购员，体系管理员，质量改进管理员，实验员，质量管理员，生产操作工。工......",
+    "update_date": "2026-12-10",
+    "deadline": "2027-01-03",
+    "days_left": 24
+  },
+  {
+    "name": "四川五粮液物产有限公司",
+    "comp_type": "央国企",
+    "industry": "国企",
+    "recruit": "秋招",
+    "cohort": "2027届,2026届,2025届",
+    "cities": "厦门,海口,成都,遂宁,宜宾,全国",
+    "positions": "财务人员（一），法律事务，风控专员（一），财务管理，会计学，税收学，经济学，经济统计学，数字经济，金融学，理论经济学，应用经济学，金融，数字经济，统计学，会计，审计，应用统计；法学，法律；理论经济学，......",
+    "update_date": "2026-12-10",
+    "deadline": "2026-12-18",
+    "days_left": 8
+  },
+  {
+    "name": "江西江投数字经济技术有限公司及所属企业",
+    "comp_type": "央国企",
+    "industry": "国企",
+    "recruit": "秋招",
+    "cohort": "2027届,2026届,2025届",
+    "cities": "南昌",
+    "positions": "实施运维工程师岗计算机类、自动化类、电子信息类",
+    "update_date": "2026-12-10",
+    "deadline": "2026-12-17",
+    "days_left": 7
+  },
+  {
+    "name": "云上（江西）大数据发展有限公司本部",
+    "comp_type": "央国企",
+    "industry": "国企",
+    "recruit": "秋招",
+    "cohort": "2027届,2026届,2025届",
+    "cities": "南昌",
+    "positions": "商务助理，解决方案助理管理学类；专业不限",
+    "update_date": "2026-12-10",
+    "deadline": "2026-12-17",
+    "days_left": 7
+  },
+  {
+    "name": "宜宾纸业股份有限公司",
+    "comp_type": "央国企",
+    "industry": "国企",
+    "recruit": "秋招",
+    "cohort": "2027届,2026届,2025届",
+    "cities": "宜宾",
+    "positions": "战略分析，设备维护工（一），生产操作工（一），信息化管理，业务销售经理（一），质量管理，工艺技术员，模具设计（纸浆模塑类）经济学，管理科学，工商管理，财务管理，金融学类，法学；机械类，电气类，自动化类......",
+    "update_date": "2026-12-10",
+    "deadline": "2026-12-23",
+    "days_left": 13
+  },
+  {
+    "name": "小米集团",
+    "comp_type": "民企",
+    "industry": "互联网",
+    "recruit": "秋招",
+    "cohort": "2027届",
+    "cities": "全国",
+    "positions": "研发方向、市场/运营方向、产品方向、设计方向、供应链/服务交付方向、生产制造方向",
+    "update_date": "2026-11-24",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "聚宽投资",
+    "comp_type": "民企",
+    "industry": "金融",
+    "recruit": "实习",
+    "cohort": "2027,2028届",
+    "cities": "北京",
+    "positions": "量化策略实习生、AI算法实习生",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "联合国开发计划署驻华代表处",
+    "comp_type": "社会机构",
+    "industry": "公共服务",
+    "recruit": "实习",
+    "cohort": "2027,2028届",
+    "cities": "北京",
+    "positions": "传播与创新实习生",
+    "update_date": "2026-12-10",
+    "deadline": "2026-12-20",
+    "days_left": 10
+  },
+  {
+    "name": "龙旗科技",
+    "comp_type": "民企",
+    "industry": "科技",
+    "recruit": "实习",
+    "cohort": "2027届,2028届",
+    "cities": "杭州",
+    "positions": "HR实习岗,人力资源实习生（招聘和品牌企划）,人力资源实习生（员工关系和品牌建设）人力资源、工商管理、心理学、数据分析",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "瑞生国际律师事务所",
+    "comp_type": "外企/合资",
+    "industry": "外企,专业服务",
+    "recruit": "实习",
+    "cohort": "2027届,2028届",
+    "cities": "北京",
+    "positions": "实习生",
+    "update_date": "2026-12-10",
+    "deadline": "2027-02-01",
+    "days_left": 53
+  },
+  {
+    "name": "睿能科技",
+    "comp_type": "民企",
+    "industry": "科技",
+    "recruit": "秋招",
+    "cohort": "2027届",
+    "cities": "上海,嘉兴,绍兴,福州",
+    "positions": "研发岗，电气、电子、自动化、机械、通信、微电子、测控、信号、软件",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "浩鲸科技",
+    "comp_type": "民企",
+    "industry": "科技",
+    "recruit": "秋招",
+    "cohort": "2027届",
+    "cities": "北京,南京,福州,长沙,广州,西安",
+    "positions": "深度学习算法工程师,推理优化工程师,语音算法工程师,算法工程师（能源优化与智能控制）,算法工程师（推理加速）,大模型平台工程师,Python / 本体研发工程师,全栈开发工程师（具身智能）,大模型开发......",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "龙旗科技",
+    "comp_type": "民企",
+    "industry": "科技",
+    "recruit": "秋招补录",
+    "cohort": "2027届",
+    "cities": "上海,苏州,合肥,南昌,深圳,惠州,西安",
+    "positions": "基带工程师，结构设计工程师，驱动工程师，自动化结构工程师，应用开发工程师，IT 开发工程师，嵌入式软件开发工程师，软件测试工程师，生产计划工程师，物料计划工程师，资源开发工程师，交付物流工程师，采购履......",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "欧摩威",
+    "comp_type": "外企/合资",
+    "industry": "外企,新能源",
+    "recruit": "秋招",
+    "cohort": "2027届",
+    "cities": "上海,重庆",
+    "positions": "研发管培生,嵌入式软件工程师（数字钥匙方向）,嵌入式软件工程师（智能车灯方向）,嵌入式软件工程师（UWB/Radar方向）,雷达算法工程师",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "沃尔玛中国",
+    "comp_type": "外企/合资",
+    "industry": "外企,消费",
+    "recruit": "秋招",
+    "cohort": "2027届",
+    "cities": "苏州,广州,深圳",
+    "positions": "支持中心（总部）管培生,山姆采购方向,社区店管培生",
+    "update_date": "2026-12-10",
+    "deadline": "2026-12-23",
+    "days_left": 13
+  },
+  {
+    "name": "中国建科",
+    "comp_type": "央国企",
+    "industry": "地产/建筑,国企",
+    "recruit": "秋招",
+    "cohort": "2027届,海外往届",
+    "cities": "北京,天津,深圳,全国",
+    "positions": "JAVA开发工程师，计算机、软件工程、建筑学类、土木工程类、景观类、经济类、能源动力类、电气类、计算机类、人工智能类、工程消防类、数字艺术类、建筑历史与遗产保护类、市政环境类、水利类、道桥勘察类、数据......",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "云南省阜外心血管病医院",
+    "comp_type": "事业单位",
+    "industry": "事业单位",
+    "recruit": "秋招",
+    "cohort": "2027届",
+    "cities": "昆明",
+    "positions": "内科医师,外科医师,手术平台医师（麻醉医师/体外循环医师）,重症医师,检验技师,医技平台医师（超声医师/放射影像医师）,输血技师,区域医疗中心科研骨干，临床医学、内科学、急诊医学、神经病学、外科学、儿......",
+    "update_date": "2026-12-10",
+    "deadline": "2027-12-31",
+    "days_left": 386
+  },
+  {
+    "name": "河南资本集团",
+    "comp_type": "央国企",
+    "industry": "国企",
+    "recruit": "秋招",
+    "cohort": "2025届,2026届,2027届",
+    "cities": "郑州,新乡,成都",
+    "positions": "财务会计岗,财务管理岗,数据分析师,后端开发工程师,车载感知与控制算法工程师,嵌入式BSP与视觉驱动开发工程师,投资经理,经营管理岗,费用审核与核算岗",
+    "update_date": "2026-12-10",
+    "deadline": "2026-12-22",
+    "days_left": 12
+  },
+  {
+    "name": "深圳空管站",
+    "comp_type": "事业单位",
+    "industry": "事业单位",
+    "recruit": "秋招",
+    "cohort": "2027届",
+    "cities": "深圳",
+    "positions": "通信导航监视人员,气象（观测预报）人员，电子信息类、自动化类、计算机类、导航工程、信息管理与信息系统、电子科学与技术、信息与通信工程、计算机科学与技术、电子信息、大气科学、应用气象学、气象",
+    "update_date": "2026-12-10",
+    "deadline": "2026-12-16",
+    "days_left": 6
+  },
+  {
+    "name": "山东玖瑞农业集团",
+    "comp_type": "民企",
+    "industry": "农林牧渔",
+    "recruit": "秋招",
+    "cohort": "2027届",
+    "cities": "北京,盘锦,连云港,青岛,淄博,东营,烟台,潍坊,济宁,泰安,日照,临沂,德州,聊城,滨州,菏泽,焦......",
+    "positions": "管培生,配方师,兽医师,研发师,动物疾病检测师,技术服务老师,储备品控经理,品管员,化验员,饲料营销,服务营销,储备生产经理,储备采购经理,储备养殖场长,放养经理,驻场实证员,总助,储备人力经理,储备......",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "恒鑫智能",
+    "comp_type": "民企",
+    "industry": "其他,科技",
+    "recruit": "秋招",
+    "cohort": "2027届",
+    "cities": "中山",
+    "positions": "职能管理类,研发技术类,生产制造类,项目交付类，人力资源管理、财务管理、物流管理、机械设计、机电一体化、工业机器人、软件工程、数控技术、模具设计与制造、机械制造、电气自动化、智能机电技术",
+    "update_date": "2026-12-10",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
     "name": "北京海归协会",
     "comp_type": "社会机构",
     "industry": "其他",
@@ -33,7 +513,7 @@
     "positions": "综合岗，基层党建岗，商务支撑岗，产品经理，解决方案架构师计算机科学与技术，经济学门类，管理学门类，文学门类，法学门类，哲学门类，电子信息",
     "update_date": "2026-12-09",
     "deadline": "2026-12-15",
-    "days_left": 6
+    "days_left": 5
   },
   {
     "name": "宇通集团",
@@ -81,7 +561,7 @@
     "positions": "投资研究岗,国民经济学，财政学，金融学，国际贸易学",
     "update_date": "2026-12-09",
     "deadline": "2026-12-16",
-    "days_left": 7
+    "days_left": 6
   },
   {
     "name": "心田花开",
@@ -117,7 +597,7 @@
     "positions": "思政系列教师,思政系列教师(心理专岗),综合事务岗,综合事务岗1,综合事务岗2,综合事务岗3,专业技术岗,财会类专业技术岗,合同审查专员岗,安全与架构设计专业技术岗,教学资源与环境设计专业技术岗,设备......",
     "update_date": "2026-12-09",
     "deadline": "2026-12-13",
-    "days_left": 4
+    "days_left": 3
   },
   {
     "name": "JoinQuant聚宽",
@@ -152,18 +632,6 @@
     "cities": "佛山,海外",
     "positions": "制冷、结构、电气、质量工程师、国际销售、采购和海外HRBP",
     "update_date": "2026-12-09",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "小米集团",
-    "comp_type": "民企",
-    "industry": "互联网",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "全国",
-    "positions": "研发方向、市场/运营方向、产品方向、设计方向、供应链/服务交付方向、生产制造方向",
-    "update_date": "2026-11-24",
     "deadline": "招满为止",
     "days_left": null
   },
@@ -213,7 +681,7 @@
     "positions": "编辑岗位、记者岗位、行政岗位",
     "update_date": "2026-12-09",
     "deadline": "2026-12-14",
-    "days_left": 5
+    "days_left": 4
   },
   {
     "name": "海南省国有资本运营有限公司",
@@ -249,7 +717,7 @@
     "positions": "技术带头人（技术专家），财务管理，模具设计工程师，研发工程师，研发工程师（两业融合），工艺工程师，产品工程师，设计工程师，总装工艺工程师，感知算法工程师，技术研发（铸造 / 加工），信息化技术，研发技......",
     "update_date": "2026-12-09",
     "deadline": "2027-01-10",
-    "days_left": 32
+    "days_left": 31
   },
   {
     "name": "天津市水务规划勘测设计有限公司",
@@ -273,7 +741,7 @@
     "positions": "能源环保管理岗、综合事务岗、税务管理岗、工程审计岗、产业规划岗、深化改革岗、人力资源事务岗、软件开发岗（一）、数字化 BP 岗、业务支持专员、资金结算专员、法务专员能源与动力工程，新能源科学与工程，环......",
     "update_date": "2026-12-09",
     "deadline": "2026-12-18",
-    "days_left": 9
+    "days_left": 8
   },
   {
     "name": "河南中烟工业有限责任公司",
@@ -285,7 +753,7 @@
     "positions": "实验（工程）技术人员，分析化学，香料香精技术与工程，烟草科学与工程，食品科学与工程，食品工程，化学工程与技术，有机化学",
     "update_date": "2026-12-09",
     "deadline": "2026-12-11",
-    "days_left": 2
+    "days_left": 1
   },
   {
     "name": "徕博科",
@@ -296,6 +764,18 @@
     "cities": "上海",
     "positions": "助理研究员实习生/大分子、助理研究员实习生/小分子、药代动力学项目协调实习生、样本管理实习生、质量控制实习生、质量保证实习生",
     "update_date": "2026-12-09",
+    "deadline": "招满为止",
+    "days_left": null
+  },
+  {
+    "name": "图拉斯",
+    "comp_type": "民企",
+    "industry": "数码产品",
+    "recruit": "秋招",
+    "cohort": "2027届",
+    "cities": "深圳",
+    "positions": "天猫运营管培生、管理方向管培生、抖音电商管培生、海外市场管培生、AI管培生",
+    "update_date": "2026-09-18",
     "deadline": "招满为止",
     "days_left": null
   },
@@ -489,7 +969,7 @@
     "positions": "财务会计岗，产品经理岗，医疗 AIGC 算法工程师，法务岗财务，审计，金融，财经类，医疗，公共卫生，计算机，软件，大数据，法律（法学），法律（非法学），法学类",
     "update_date": "2026-12-09",
     "deadline": "2026-12-17",
-    "days_left": 8
+    "days_left": 7
   },
   {
     "name": "青海省事业单位",
@@ -501,7 +981,7 @@
     "positions": "临床医师，内科医师，外科医师，妇产科医师，儿科医师，眼科医师，耳鼻咽喉头颈外科医师，口腔科医师，骨科医师，神经内科医师，心血管内科医师，急诊重症医师，麻醉科医师，中医师，藏医师，中西医结合医师，康复医......",
     "update_date": "2026-12-09",
     "deadline": "2027-05-30",
-    "days_left": 172
+    "days_left": 171
   },
   {
     "name": "山东辖内农村商业银行",
@@ -513,19 +993,7 @@
     "positions": "省联社管培生,农商银行信息科技岗,农商银行客户经理岗",
     "update_date": "2026-12-08",
     "deadline": "2026-12-16",
-    "days_left": 7
-  },
-  {
-    "name": "澜舟数字科技",
-    "comp_type": "民企",
-    "industry": "互联网",
-    "recruit": "秋招提前批",
-    "cohort": "2026届本科及以上",
-    "cities": "海川新区",
-    "positions": "数据采集治理工程师",
-    "update_date": "2026-07-12",
-    "deadline": "招满为止",
-    "days_left": null
+    "days_left": 6
   },
   {
     "name": "洛克兄弟",
@@ -561,7 +1029,7 @@
     "positions": "数字化建设与运维，计算机科学与技术，计算机技术，软件工程，人工智能",
     "update_date": "2026-12-08",
     "deadline": "2026-12-15",
-    "days_left": 6
+    "days_left": 5
   },
   {
     "name": "晋飞碳纤",
@@ -633,7 +1101,7 @@
     "positions": "通导、气象机务岗、通导气象设备维护维修岗（通信导航气象设备）、通信导航监视岗、通信导航监视（气象设备维修）岗、气象设备维护维修岗、气象预报观测岗、气象观测 / 预报岗、气象预报及观测岗、通导岗、气象机......",
     "update_date": "2026-12-08",
     "deadline": "2026-12-22",
-    "days_left": 13
+    "days_left": 12
   },
   {
     "name": "华勤技术",
@@ -681,7 +1149,7 @@
     "positions": "通导气象机务岗、气象预报观测岗、基建岗、财务岗、通导岗、气象机务",
     "update_date": "2026-12-08",
     "deadline": "2026-12-22",
-    "days_left": 13
+    "days_left": 12
   },
   {
     "name": "民航西南空管局",
@@ -693,7 +1161,7 @@
     "positions": "空管设备系统技术支持开发工程师、航空气象预报观测工程师",
     "update_date": "2026-12-08",
     "deadline": "2026-12-21",
-    "days_left": 12
+    "days_left": 11
   },
   {
     "name": "塔斯汀",
@@ -729,7 +1197,7 @@
     "positions": "法学类、审计类、财务类、中文或新闻类、人力资源类、投资类、工程类、人工智能类",
     "update_date": "2026-12-08",
     "deadline": "2027-01-08",
-    "days_left": 30
+    "days_left": 29
   },
   {
     "name": "文森律师事务所",
@@ -741,19 +1209,7 @@
     "positions": "跨境法律实务,全球办公室实习，法学",
     "update_date": "2026-12-08",
     "deadline": "2026-12-12",
-    "days_left": 3
-  },
-  {
-    "name": "图拉斯",
-    "comp_type": "民企",
-    "industry": "数码产品",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "深圳",
-    "positions": "天猫运营管培生、管理方向管培生、抖音电商管培生、海外市场管培生、AI管培生",
-    "update_date": "2026-09-18",
-    "deadline": "招满为止",
-    "days_left": null
+    "days_left": 2
   },
   {
     "name": "浙江日报报业集团",
@@ -777,19 +1233,7 @@
     "positions": "法律研究岗,法律业务岗,财会业务岗,金融业务岗，法律类、会计、财务管理、审计、金融学、金融工程、数理金融、金融数学、金融科技、统计学",
     "update_date": "2026-12-08",
     "deadline": "2027-01-15",
-    "days_left": 37
-  },
-  {
-    "name": "济南泉汇人才发展有限公司",
-    "comp_type": "央国企",
-    "industry": "国企",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "济南",
-    "positions": "出纳岗，业务支持岗，财务管理，会计，审计，专业不限",
-    "update_date": "2026-12-08",
-    "deadline": "2026-12-09",
-    "days_left": 0
+    "days_left": 36
   },
   {
     "name": "首都医科大学附属北京世纪坛医院",
@@ -801,7 +1245,7 @@
     "positions": "医生（口腔科），医生（超声科），护理（临床护理），医生（肿瘤内科），医生（心血管内科），医生（腹膜肿瘤外科），医生（普通外科），医生（骨科），医生（淋巴外科），医生（神经外科），医生（泌尿外科），医生......",
     "update_date": "2026-12-08",
     "deadline": "2026-12-24",
-    "days_left": 15
+    "days_left": 14
   },
   {
     "name": "南京欢乐谷",
@@ -813,18 +1257,6 @@
     "positions": "数据分析岗、设备工程师、品牌策划岗、戏剧编导岗、道具设计岗、成本管理岗、设备维修岗",
     "update_date": "2026-12-08",
     "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "松果智能研究院",
-    "comp_type": "外企",
-    "industry": "人工智能",
-    "recruit": "日常实习",
-    "cohort": "2026届本科及以上",
-    "cities": "星港园区",
-    "positions": "前端页面质量分析实习生",
-    "update_date": "2026-07-12",
-    "deadline": "长期有效",
     "days_left": null
   },
   {
@@ -849,7 +1281,7 @@
     "positions": "节目编导、艺人统筹、新媒体编辑、后期剪辑包装",
     "update_date": "2026-12-08",
     "deadline": "2027-02-28",
-    "days_left": 81
+    "days_left": 80
   },
   {
     "name": "IQVIA艾昆纬",
@@ -885,7 +1317,7 @@
     "positions": "监理员",
     "update_date": "2026-12-08",
     "deadline": "2026-12-21",
-    "days_left": 12
+    "days_left": 11
   },
   {
     "name": "奇瑞墨甲机器人",
@@ -945,7 +1377,7 @@
     "positions": "政治中心编辑,法律中心编辑,编辑,财经编辑室编辑,综合编辑室编辑,经管编辑室编辑,社科编辑室编辑,图书编辑,新媒体渠道运营,中学理科教材编辑(数学、物理),科学专著编辑(数学),工业类策划编辑,农业图......",
     "update_date": "2026-12-08",
     "deadline": "2026-12-20",
-    "days_left": 11
+    "days_left": 10
   },
   {
     "name": "药明康德",
@@ -1101,7 +1533,7 @@
     "positions": "财务经营管理储备岗位,化工工艺技术储备岗位,化工新材料操作岗位会计学、财务管理、审计学、经济学、经济统计学、税收学、化学工程与工艺、安全工程、化工安全工程、环境安全、新能源、石油化工生产技术、炼油技术......",
     "update_date": "2026-12-07",
     "deadline": "2026-12-18",
-    "days_left": 9
+    "days_left": 8
   },
   {
     "name": "福建省港设船舶检验有限公司",
@@ -1125,7 +1557,7 @@
     "positions": "城乡社区志愿服务人员",
     "update_date": "2026-12-07",
     "deadline": "2026-12-11",
-    "days_left": 2
+    "days_left": 1
   },
   {
     "name": "洛阳轴承研究所有限公司",
@@ -1173,7 +1605,7 @@
     "positions": "科研管理岗，标准化研究岗，系统研发岗，证件芯片操作系统应用研发岗，装备研发岗，人工智能和大数据研究岗（一），人工智能和大数据研究岗（二），网络与信息安全岗，综合管理岗（研究所综合部门），纪检审计岗，综......",
     "update_date": "2026-12-07",
     "deadline": "2026-12-15",
-    "days_left": 6
+    "days_left": 5
   },
   {
     "name": "深信服",
@@ -1197,7 +1629,7 @@
     "positions": "党建工作岗,量化风险管理岗,内控管理岗,证券信托业务投资经理岗经济金融、财务会计、市场营销、人文、管理、法律、理工科",
     "update_date": "2026-12-07",
     "deadline": "2026-12-20",
-    "days_left": 11
+    "days_left": 10
   },
   {
     "name": "中国科学院计算技术研究所",
@@ -1317,7 +1749,7 @@
     "positions": "综合类、科技类",
     "update_date": "2026-12-07",
     "deadline": "2027-04-25",
-    "days_left": 137
+    "days_left": 136
   },
   {
     "name": "GE医疗",
@@ -1340,450 +1772,6 @@
     "cities": "北京",
     "positions": "算法类：大模型算法；搜索推荐算法、研发类：AI开发；后端开发；前端开发；测试开发、产品类：AI产品；AI Agent产品；C端产品；B端产品；数据平台产品；风控产品、运营类：AI产品运营；交易产品运营......",
     "update_date": "2026-12-07",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "中国一汽",
-    "comp_type": "央国企",
-    "industry": "汽车产业",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "长春",
-    "positions": "固态电池单体设计员、热管理控制专业设计师、高压电气开发员、车云中台开发员、控制器硬件开发员、智控系统集成成员、安卓开发工程师、制动开发员、悬架开发员、底盘电控开发工程师、智驾系统开发工程师、有色材料工......",
-    "update_date": "2026-12-07",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "一汽股权",
-    "comp_type": "央国企",
-    "industry": "汽车产业",
-    "recruit": "秋招",
-    "cohort": "2026,2027届",
-    "cities": "天津",
-    "positions": "股权投资类、投后管理类、招标采购类、财务类、汽车类、化学与材料类、新能源研发类、机械类、数学类、电气类、金融类、财经类",
-    "update_date": "2026-12-07",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "歌尔",
-    "comp_type": "民企",
-    "industry": "机械/电子",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "北京,上海,青岛,潍坊,济南,威海,深圳,成都,西安,香港,南京",
-    "positions": "声学研发岗、光学研发岗、机械开发岗、软件研发岗、算法研发岗、硬件研发岗、生产工艺岗、模具设计岗、工装设计制造岗、精益工程岗、设备管理岗、品质管理岗、供应商开发岗、订单管理岗、采购履行岗、生产计划调度岗......",
-    "update_date": "2026-12-07",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "吴川农商银行",
-    "comp_type": "银行",
-    "industry": "银行",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "顶级节点",
-    "positions": "金融业务类岗位",
-    "update_date": "2026-12-07",
-    "deadline": "2026-12-13",
-    "days_left": 4
-  },
-  {
-    "name": "成都市规划设计研究院",
-    "comp_type": "事业单位",
-    "industry": "设计/装修",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "成都",
-    "positions": "国土空间规划技术岗；区域及产业规划技术岗；系统开发运维工程师",
-    "update_date": "2026-12-07",
-    "deadline": "2026-12-16",
-    "days_left": 7
-  },
-  {
-    "name": "天津欢乐谷",
-    "comp_type": "央国企",
-    "industry": "商旅",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "天津",
-    "positions": "运营管理类·演艺编导岗；运营管理类·舞美设计岗",
-    "update_date": "2026-12-07",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "武汉欢乐谷",
-    "comp_type": "央国企",
-    "industry": "商旅",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "武汉",
-    "positions": "品牌管理岗；市场策划岗；人力资源岗；舞台灯光设计岗",
-    "update_date": "2026-12-07",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "福建农信（农商银行/农信社）",
-    "comp_type": "银行",
-    "industry": "银行",
-    "recruit": "秋招",
-    "cohort": "2025,2026,2027届",
-    "cities": "福州,泉州",
-    "positions": "综合服务岗、金融科技岗",
-    "update_date": "2026-12-07",
-    "deadline": "2026-12-18",
-    "days_left": 9
-  },
-  {
-    "name": "深圳新东方",
-    "comp_type": "民企",
-    "industry": "教育/培训",
-    "recruit": "实习",
-    "cohort": "2027,2028届",
-    "cities": "深圳",
-    "positions": "寒假助教实习生",
-    "update_date": "2026-12-07",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "致同会计师事务所",
-    "comp_type": "民企",
-    "industry": "财税/审计",
-    "recruit": "实习",
-    "cohort": "2027,2028届",
-    "cities": "北京,上海,广州,深圳,杭州,宁波,成都,天津",
-    "positions": "审计实习生、咨询实习生、财务部实习生",
-    "update_date": "2026-12-07",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "黑翼资产",
-    "comp_type": "民企",
-    "industry": "金融",
-    "recruit": "商赛/训练营",
-    "cohort": "2027,2028届",
-    "cities": "成都",
-    "positions": "探寻量化新星冬季实训营、AI多模态创意赛",
-    "update_date": "2026-12-07",
-    "deadline": "2026-12-31",
-    "days_left": 22
-  },
-  {
-    "name": "21世纪经济报道",
-    "comp_type": "央国企",
-    "industry": "传媒出版",
-    "recruit": "实习",
-    "cohort": "2027,2028届",
-    "cities": "深圳",
-    "positions": "实习财经记者",
-    "update_date": "2026-12-07",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "信璞投资",
-    "comp_type": "民企",
-    "industry": "金融",
-    "recruit": "实习",
-    "cohort": "2027,2028届",
-    "cities": "上海",
-    "positions": "研究助理实习生",
-    "update_date": "2026-12-07",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "南昌新东方",
-    "comp_type": "民企",
-    "industry": "教育/培训",
-    "recruit": "实习",
-    "cohort": "2027,2028届",
-    "cities": "南昌",
-    "positions": "助教",
-    "update_date": "2026-12-07",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "ABC美好社会咨询社",
-    "comp_type": "民企",
-    "industry": "财税/审计",
-    "recruit": "实习",
-    "cohort": "2027,2028届",
-    "cities": "线上远程",
-    "positions": "品牌传播（BPR）实习生",
-    "update_date": "2026-12-07",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "腾讯游戏",
-    "comp_type": "民企",
-    "industry": "互联网",
-    "recruit": "实习",
-    "cohort": "2028,2029届",
-    "cities": "远程",
-    "positions": "游戏策划",
-    "update_date": "2026-12-07",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "海丰农商银行",
-    "comp_type": "银行",
-    "industry": "银行/国有行",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "深汕特别合作区、汕尾市-海丰县",
-    "positions": "综合柜员岗",
-    "update_date": "2026-12-06",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "赛美特集团",
-    "comp_type": "民企",
-    "industry": "互联网/人工智能",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "全国",
-    "positions": "软件测试工程师",
-    "update_date": "2026-12-06",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "国家外汇管理局中央外汇业务中心",
-    "comp_type": "事业单位",
-    "industry": "金融/证券",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "北京",
-    "positions": "综合管理岗投资研究岗运营管理岗法律岗 合规岗信息技术岗 人力资源管理岗",
-    "update_date": "2026-12-06",
-    "deadline": "2026-12-25",
-    "days_left": 16
-  },
-  {
-    "name": "FunPlus",
-    "comp_type": "民企",
-    "industry": "互联网/人工智能",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "北京",
-    "positions": "游戏策划类 艺术类 发行类 技术类产品类运营类用研/行研类项日管理类",
-    "update_date": "2026-12-06",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "容百集团",
-    "comp_type": "民企",
-    "industry": "石油石化/化学化工",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "贵州六盘水 广西钦州贵州毕节",
-    "positions": "研发工程师 工艺工程师 设备工程师装备工程师采购工程师 采矿工程师 选矿工艺工程师 检测工程师",
-    "update_date": "2026-12-06",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "沙钢集团",
-    "comp_type": "央国企",
-    "industry": "其他",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "苏州,张家港",
-    "positions": "冶金类,材料类,机械类,电气类,智能AI类,能源动力类,矿物化工类,安全环保类,物流航运类,管理类冶金工程、钢铁冶金、冶金物理化学、材料冶金、冶金资源与环境、材料科学与工程、材料学、材料工程、金属材料......",
-    "update_date": "2026-12-05",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "异格技术",
-    "comp_type": "民企",
-    "industry": "科技",
-    "recruit": "秋招",
-    "cohort": "2027届,2028届",
-    "cities": "北京,上海,苏州",
-    "positions": "数字IP设计工程师,模拟电路设计工程师,芯片验证工程师,数字IC设计工程师,全定制电路设计工程师,EDA算法工程师,C++开发工程师,硅后验证工程师/芯片系统测试,FPGA应用工程师,FAE现场支持工......",
-    "update_date": "2026-12-05",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "江铜集团江铜国际贸易有限公司",
-    "comp_type": "央国企",
-    "industry": "国企",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "上海",
-    "positions": "管培生财政学类，经济与贸易类，电子商务类，金融学类，物流管理与工程类，外国语言文学类，工商管理类，公共管理类，心理学类，旅游管理类，管理科学与工程类，统计学类，法学类，经济学类，图书情报与档案管理类，......",
-    "update_date": "2026-12-05",
-    "deadline": "2026-12-18",
-    "days_left": 9
-  },
-  {
-    "name": "江铜南方公司",
-    "comp_type": "央国企",
-    "industry": "国企",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "广州",
-    "positions": "资金出纳岗会计学，金融学类，工商管理学",
-    "update_date": "2026-12-05",
-    "deadline": "2026-12-13",
-    "days_left": 4
-  },
-  {
-    "name": "铺路石青少年发展中心",
-    "comp_type": "社会结构",
-    "industry": "教育",
-    "recruit": "实习",
-    "cohort": "2027届,2028届",
-    "cities": "上海",
-    "positions": "传播实习生,远程志愿项目实习生,居家志愿项目实习生,数字素养（电脑教学）项目实习生,社会情感学习项目实习生,上海英语教学项目实习生,筹款实习生,铺路石之家实习生",
-    "update_date": "2026-12-05",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "零跑汽车",
-    "comp_type": "民企",
-    "industry": "新能源",
-    "recruit": "秋招补录",
-    "cohort": "2027届",
-    "cities": "天津,上海,杭州,湖州,金华,重庆,全国",
-    "positions": "硬件工程师（底盘 / 热管理），网络安全工程师（底盘），热管理应用软件工程师，系统软件工程师（底盘 / 热管理），压缩机产品工程师，制造质量工程师（底盘 / 热管理），工艺工程师（底盘 / 热管理），......",
-    "update_date": "2026-12-05",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "信璞投资",
-    "comp_type": "民企",
-    "industry": "银行/金融",
-    "recruit": "实习",
-    "cohort": "2027届,2028届",
-    "cities": "上海",
-    "positions": "研究助理实习生",
-    "update_date": "2026-12-05",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "世茂服务",
-    "comp_type": "民企",
-    "industry": "地产/建筑,专业服务",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "上海,福州,全国",
-    "positions": "品质管理类,业务管理类,管家类,工程类专业不限",
-    "update_date": "2026-12-05",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "洲明科技",
-    "comp_type": "民企",
-    "industry": "科技",
-    "recruit": "秋招补录",
-    "cohort": "2027届",
-    "cities": "南昌,深圳,惠州,中山,全国,海外",
-    "positions": "电子工程师,国际销售工程师,国内销售工程师,技术支持工程师,仿真工程师,运营专员,方案工程师,质量工程师,工艺工程师（研发）小语种、理工科、西班牙语、葡萄牙语、俄语、阿拉伯语、越南语、意大利语、印尼语......",
-    "update_date": "2026-12-05",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "Inditex People",
-    "comp_type": "外企/合资",
-    "industry": "消费,外企",
-    "recruit": "秋招",
-    "cohort": "2027届,2026届",
-    "cities": "北京,呼和浩特,大连,哈尔滨,杭州,金华,合肥,济南,长沙,广州,海口,重庆,成都,全国",
-    "positions": "门店陈列管培生专业不限，服装设计、艺术设计、时尚管理",
-    "update_date": "2026-12-05",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "招商银行合肥分行",
-    "comp_type": "银行",
-    "industry": "银行/金融",
-    "recruit": "实习",
-    "cohort": "2027届,2028届",
-    "cities": "鞍山,合肥,芜湖,淮南,马鞍山,淮北,安庆,六安",
-    "positions": "市场营销实习生、数字金融实习生专业不限（STEM专业优先）、计算机类、软件工程类、信息技术类相关专业",
-    "update_date": "2026-12-05",
-    "deadline": "2026-12-31",
-    "days_left": 22
-  },
-  {
-    "name": "中国南水北调集团有限公司北京财务共享中心",
-    "comp_type": "央国企",
-    "industry": "国企",
-    "recruit": "秋招",
-    "cohort": "2027届",
-    "cities": "北京",
-    "positions": "信息化管理岗，业务操作岗计算机科学与技术，软件工程，电子信息，会计，工商管理，金融（保险）",
-    "update_date": "2026-12-05",
-    "deadline": "2026-12-17",
-    "days_left": 8
-  },
-  {
-    "name": "惠安农信联社",
-    "comp_type": "银行",
-    "industry": "银行/金融",
-    "recruit": "秋招",
-    "cohort": "2025届,2026届,2027届",
-    "cities": "福州,泉州,全国",
-    "positions": "综合服务岗,金融科技岗经济、金融、会计、统计、法学、管理、中国语言文学、新闻传播学、计算机、农学、林学、渔学",
-    "update_date": "2026-12-05",
-    "deadline": "2026-12-18",
-    "days_left": 9
-  },
-  {
-    "name": "海康机器人",
-    "comp_type": "央国企",
-    "industry": "科技",
-    "recruit": "实习",
-    "cohort": "2027届,2028届",
-    "cities": "杭州,东莞",
-    "positions": "算法工程师,图像调试实习生,热线技术支持工程师,产品技术支持工程师,技术支持工程师,海外产品售前工程师控制、机械电子、机器人、自动化、电子、计算机、光学、计算机类、通信类、自动化类、理工科相关专业、软......",
-    "update_date": "2026-12-05",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "金钢科技",
-    "comp_type": "民企",
-    "industry": "其他,科技",
-    "recruit": "实习",
-    "cohort": "2028届",
-    "cities": "北京",
-    "positions": "具身智能算法实习生,机器人运动控制算法实习生,机器人力控算法实习生,传感器算法实习生,机械结构实习生,嵌入式软件实习生",
-    "update_date": "2026-12-05",
-    "deadline": "招满为止",
-    "days_left": null
-  },
-  {
-    "name": "秦丝科技",
-    "comp_type": "民企",
-    "industry": "其他",
-    "recruit": "实习",
-    "cohort": "2027届,2028届",
-    "cities": "杭州,长沙",
-    "positions": "AI运营实习生新媒体类",
-    "update_date": "2026-12-05",
     "deadline": "招满为止",
     "days_left": null
   }
